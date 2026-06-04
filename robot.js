@@ -51,7 +51,7 @@ class RoboViewer {
     this.container = container;
     this.options = {
       // --- Указать путь до модели: например ./folder_name/robot.glb ---
-      modelPath: 'robot.glb',
+      modelPath: 'https://cdn.jsdelivr.net/gh/AntonKulik97/tms-ai-robot@main/robot.glb',
       modelScale: 1,
       modelPosition: { x: 0, y: 0, z: -4 },
       autoCenter: true,
